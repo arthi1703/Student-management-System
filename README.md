@@ -105,4 +105,3 @@ The application uses CSV-based file storage to maintain student records even aft
 - Data is stored locally in CSV files rather than a database.
 
 
-**Thank you for visiting the Student Management System repository!**
